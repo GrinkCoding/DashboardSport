@@ -1,0 +1,362 @@
+
+:root {
+    /* Arrière-plans */
+    --bg-main: #0B1220;
+    --bg-card: #151F33;
+    --border-color: #2A3B59;
+
+    /* Couleurs sportives */
+    --color-running: #2997FF;
+    --color-cycling: #4FE28A;
+    --color-purple: #8B5CF6;
+
+    /* Typographie */
+    --text-primary: #F5F7FB;
+    --text-secondary: #AAB8CE;
+
+    /* Dimensions */
+    --banner-height: 10rem;
+    --spacing: .6rem;
+    --border-width: 0.125rem;
+    --radius: 0.5rem;
+}
+
+/* Réinitialisation */
+*, ::before, ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 87.5%;
+    height: 100vh;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+main{
+background-color:var(--bg-main);
+height:100vh;
+width:88%;
+}
+
+.head_add_activity{
+    height: 4rem;
+    width: 100%;
+    border: .1rem solid var(--border-color);
+    margin-bottom:2rem;
+    background-color: (--bg-card);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.head_calendar{
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    
+
+    mask-image: url("../icons/calendar.svg");
+    -webkit-mask-image: url("../icons/calendar.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: var(--text-secondary);
+
+}
+
+.head-date{
+    color:var(--text-secondary);
+    padding: 0 1.5rem;
+}
+
+.head-date::first-letter{
+    text-transform: uppercase;
+}
+
+.head-barre{
+    height: 2rem;
+    width: 0.1rem;
+    background-color: var(--text-secondary);
+    margin-right: 2rem;
+}
+
+
+.head-user{
+    display: inline-block;
+    width:2rem;
+    height:2rem;
+    mask-image: url("../icons/avatar-user.svg");
+    -webkit-mask-image: url("../icons/avatar-user.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: var(--text-secondary);
+    margin-right: 2rem;
+    cursor: pointer;
+}
+
+/* NAV  */
+
+
+
+.titre-icone {
+  display: inline-block;
+  width: 4rem;
+  height: 4rem;
+  margin-right:1rem;
+  margin-left:1rem;
+  margin-bottom:2rem;
+  background-image: url("../icons/ajouter-activite-circle-plus-filled.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+
+}
+
+.titre-container{
+    display:flex;
+}
+
+.titre-page{
+    color:var(--text-primary);
+}
+
+.titre-page-presentation{
+    color:var(--text-secondary);
+}
+
+.container-form {
+    height: 70vh;
+    width: 97.8%;
+    margin: 0 auto;
+    border-radius: 1rem;
+    background:
+        /* fondu noir à gauche */
+        linear-gradient(
+            to right,
+            var(--bg-card) 0%,
+            var(--bg-card) 55%,
+            transparent 75%
+        ),
+        /* vignettage arrondi autour du coureur */
+        radial-gradient(
+            ellipse 65% 50% at 65% 50%,
+            transparent 55%,
+            var(--bg-card) 100%
+        ),
+        url("../banniere-1440.webp") right center / auto 100% no-repeat,
+        var(--bg-card);
+        border: 0.1rem solid var(--border-color)
+}
+
+.footer-add-activity{
+    height:4rem;
+    width:97.8%;
+    margin: 0 auto;
+    border-top: 0.1rem solid var(--border-color);
+    margin-top: 1.5rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-retour{
+    width:15rem;
+    padding:0.8rem;
+    margin-top:2rem;
+    background:var(--bg-card);
+    text-align:center;
+    border-radius:2rem;
+    border:0.1rem solid var(--border-color);
+    cursor:pointer;
+    display:flex;
+    justify-content: space-evenly;
+    align-items:center;
+}
+
+.enregistrer-bouton{
+    width:14rem;
+    padding:0.8rem;
+    margin-top:4rem;
+    margin-left:2rem;
+    background:var(--color-running);
+    color:var(--text-primary);
+    text-align:center;
+    border-radius:2rem;
+    cursor:pointer;
+    display:flex;
+    justify-content: space-evenly;
+    align-items:center;
+    border:none;
+    font-weight:bold;
+}
+
+.footer-icone-retour{
+    display: inline-block;
+    width:1.5rem;
+    height:1.5rem;
+    mask-image: url("../icons/retour-arrow-left.svg");
+    -webkit-mask-image: url("../icons/retour-arrow-left.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: var(--text-primary);
+
+
+}
+
+.footer-enregistrer{
+    display: inline-block;
+    width:1.5rem;
+    height:1.5rem;
+    mask-image: url("../icons/save.svg");
+    -webkit-mask-image: url("../icons/save.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    background-color: var(--text-primary);
+}
+
+.footer-retour-lien{
+    text-decoration:none;
+    color:var(--text-primary);
+}
+
+.form-select-sport{
+    width:15rem;
+    padding:0.8rem;
+    border-radius:2rem;
+    background-color: var(--color-running);
+    color:var(--text-primary);
+    margin-top: 1rem;
+    margin-left: 2rem;
+    border:none;
+    outline:none;
+}
+
+.form-contain{
+    margin-top:1rem;
+    margin-left: 2rem;
+}
+
+.form-box{
+    display:flex;
+    flex-direction: column;
+    width: 20rem;
+}
+
+.form-label{
+    color:var(--text-primary);
+    margin-bottom: 0.4rem;
+    margin-top: 0.4rem;
+}
+
+.form-input{
+    padding: 0.4rem;
+    border-radius: 0.4rem;
+    border:0.1rem solid var(--border-color);
+    outline:none;
+    /* filter: invert(1); */
+    background-color: var(--bg-card);
+    color:var(--text-primary);  
+    font-size: 1rem;
+}
+.label-duree{
+    margin-right: 0.5rem;
+    margin-left: 1rem;
+}
+
+.label-duree:first-child{
+    margin-left: 0rem;
+}
+
+.form-box-duree{
+    padding-top: 0.5rem;
+}
+
+.form-box-cplt{
+    display:flex;
+}
+
+.box-form-items{
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+}
+
+.box-form-items:first-child{
+    margin-right: 1rem;
+}
+
+.enregistrer-bouton{
+    width:14rem;
+    padding:0.8rem;
+    margin-top:4rem;
+    margin-left:2rem;
+    background:var(--color-running);
+    color:var(--text-primary);
+    text-align:center;
+    border-radius:2rem;
+    cursor:pointer;
+    display:flex;
+    justify-content: space-evenly;
+    align-items:center;
+    border:none;
+    font-weight:bold;
+}
+
+.form-input::-webkit-calendar-picker-indicator{
+  cursor: pointer;
+  filter: invert(70%) sepia(20%) saturate(600%) hue-rotate(190deg) brightness(105%);
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  opacity: 1;               /* visibles en permanence, pas seulement au survol */
+  cursor: pointer;
+  filter: invert(70%) sepia(20%) saturate(600%) hue-rotate(190deg) brightness(105%);
+}
+
+
+/* Taille ecran laptop prog */
+@media screen and (max-width: 1536px) {
+
+    html{
+        font-size:68.75%;
+    }
+
+    body{
+        font-size: 1.4rem;
+    }
+
+    .enregistrer-bouton{
+        width:17rem;
+        padding:1.3rem;
+        margin-top:1.5rem;
+    }
+
+    .footer-retour{
+    width:25rem;
+    padding:1.2rem;
+    margin-top:1.5rem;
+    text-align:center;
+    border-radius:4rem;
+    border:0.1rem solid var(--border-color);
+}
+}
+
+

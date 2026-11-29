@@ -21,11 +21,18 @@
     --radius: 0.5rem;
 }
 
+
 /* Réinitialisation */
 *, ::before, ::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html{
+    font-size: 87.5%;
+    height: 100vh;
+    font-family: 'Roboto', sans-serif;
 }
 
 /* Conteneur principal */
@@ -46,8 +53,8 @@ nav {
     flex-shrink: 0;
     background-color: var(--bg-card);
     border-right: var(--border-width) solid var(--border-color);
-
 }
+
 .block1{
     width: 100%;
     height: 67%;
@@ -57,12 +64,11 @@ nav ul{
     list-style: none;
 }
 
-h1{
+.titre-dashboard{
     text-shadow: 0.1rem 0.1rem 0.2rem rgba(0,0,0,.5);
     transform: rotate(-15deg);
     color : var(--text-primary);
     margin-top: 2rem;
-    /* margin-bottom: 3rem; */
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 2.5rem;
@@ -70,10 +76,10 @@ h1{
 }
 
 .nav-icones{
-    display: inline-block;
-    width: 1.5rem;
-    height: 1.5rem;
-    background-color: var(--text-secondary);
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--text-secondary);
 }
 
 
@@ -82,22 +88,16 @@ h1{
     -webkit-mask-image: url("./icons/home.svg");
 }
 
+.icone-ajouter{
+     mask-image: url("./icons/ajouter-activite-circle-plus.svg");
+    -webkit-mask-image: url("./icons/ajouter-activite-circle-plus.svg");
+}
+
 .icone-sorties{
     mask-image: url("./icons/sorties.svg");
     -webkit-mask-image: url("./icons/sorties.svg");
 }
 
-
-.icone-objectifs{
-    mask-image: url("./icons/objectifs.svg");
-    -webkit-mask-image: url("./icons/objectifs.svg");   
-}
-
-.icone-records{
-    mask-image: url("./icons/records.svg");
-    -webkit-mask-image: url("./icons/records.svg");
-
-}
 
 .icone-progression{
     mask-image: url("./icons/progression.svg");
@@ -108,6 +108,10 @@ h1{
      mask-image: url("./icons/settings.svg");
     -webkit-mask-image: url("./icons/settings.svg");   
 
+}
+
+.fa-circle-plus{
+    color:var(--text-secondary);
 }
 
 .nav-list{
@@ -144,12 +148,34 @@ h1{
 }
 
 
-.card-objectif{
+.bandeau-nav{
+    height: 100%;
+    width: 97.9%;
+    position: relative;
+    background-image: url("fond-sidebar-sans-texte.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.bandeau-nav::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 50px;
+background: linear-gradient(to bottom, #151F33 0%, transparent 100%);
+pointer-events: none;
+}
+
+/* .card-objectif{
     display:flex;
     flex-direction: column;
     justify-content: space-evenly;
     width:93%;
-    height: 25%;
+    height:25%;
     background-color: var(--bg-card);
     border: var(--border-width) solid var(--border-color);
     border-radius: var(--radius);
@@ -159,7 +185,6 @@ h1{
 .icon_runner{
     width: 1.5rem;
     margin-left:0.8rem;
-    /* margin-top: .5rem; */
 }
 
 .texte1-card-objectif{
@@ -189,7 +214,7 @@ h1{
     height: 0.4rem;
     border-radius: 1rem;
     background-color:var(--color-running);
-}
+} */
 
 
 /* Conteneur du dashboard */
@@ -210,11 +235,8 @@ h1{
     position:relative;
     background-image:linear-gradient( 90deg,rgba(11, 18, 32, 0.90) 0%, rgba(11, 18, 32, 0.55) 35%, rgba(11, 18, 32, 0.15) 70%,rgba(11, 18, 32, 0) 100%),url("bandeau_runner_city2.png");
     background-repeat: no-repeat;
-    background-position: center; 
-    background-size: cover;
-    /* background-size:100%;
-    Background-position:50% 20%; */
-    
+    background-position:  100% 45%; 
+    background-size: cover; 
 }
 
 .text-bandeau{
@@ -322,7 +344,7 @@ h2{
 }
 
 .texte-donnee{
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     color : var(--text-secondary);
 }
 
@@ -410,7 +432,7 @@ h2{
 }
 
 .graphique{
-    height:64%;
+    height:70%;
 }
 
 /* EVOLUTION */
@@ -469,5 +491,32 @@ h2{
     font-size: 0.8rem;
     margin-left: 0.5rem;
     margin-top: 0.2rem;
+}
+
+
+
+
+
+/* Taille ecran laptop prog */
+@media screen and (max-width: 1536px) {
+
+    html{
+        font-size:68.75%;
+    }
+
+    body{
+        font-size: 1.4rem;
+    }
+
+    .nav-list-item{
+        padding: 0.8rem ;
+    }
+
+    .nav-icones{
+
+        width: 2rem;
+        height: 2rem;
+    }
+    
 }
 

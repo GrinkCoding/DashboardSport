@@ -14,44 +14,43 @@
 
         <!-- Barre de navigation -->
         <nav>
-
             <div class="block1">
                 <div class="nav-logo">
-                    <h1>Running Stats</h1>
+                    <h1 class="titre-dashboard">Running Stats</h1>
                 </div>
                 <div class="nav-list">
                     <ul>
-                        <li class="nav-list-item">
-                            <!---->
-                            <!--<img src="./icons/home.svg" alt="Maison" width="24">-->
-                            <span class="nav-icones icone-home"></span>
-                            <a href="#" class="nav-liens">Tableau de bord</a>
+                        <li class="nav-list-item bouton-actif-nav-list-item">
+                            <span class="nav-icones icone-home bouton-actif-nav-icones"></span>
+                            <a href="#" class="nav-liens bouton-actif-nav-liens">Tableau de bord</a>
                         </li>
-                        <li class="nav-list-item bouton_actif">
+
+                         <li class="nav-list-item">
+                            <span class="nav-icones icone-ajouter"></span>
+                            <a href="pages/add_activity.html" class="nav-liens">Ajouter une activité</a>
+                        </li>
+
+                        <li class="nav-list-item">
                             <span class="nav-icones icone-sorties"></span>
-                            <a href="#" class="nav-liens">Mes sorties</a>
+                            <a href="pages/sorties.html" class="nav-liens">Mes sorties</a>
                         </li>
-                        <li class="nav-list-item">
-                            <span class="nav-icones icone-objectifs"></span>
-                            <a href="#" class="nav-liens">Mes objectifs</a>
-                        </li>
-                        <li class="nav-list-item">
-                            <span class="nav-icones icone-records"></span>
-                            <a href="#" class="nav-liens">Mes records</a>
-                        </li>
+
                         <li class="nav-list-item">
                             <span class="nav-icones icone-progression"></span>
-                            <a href="#" class="nav-liens">Progression</a>
+                            <a href="#" class="nav-liens">Statistiques</a>
                         </li>
+
                         <li class="nav-list-item">
-                        <span class="nav-icones icone-parametre"></span>
-                        <a href="#" class="nav-liens">Paramètres</a>
+                            <span class="nav-icones icone-parametre"></span>
+                            <a href="#" class="nav-liens">Paramètres</a>
                         </li>
                     </ul>
                 </div>
             </div>
+
+            <div class="bandeau-nav"></div>
             
-            <div class="card-objectif">
+            <!-- <div class="card-objectif">
                 <img class="icon_runner" src="icons/runner-emoji.png" alt="icone runner">
                 <p class="texte1-card-objectif">Continue sur ta lancée !</p>
                 <div class="objectif-barre">
@@ -61,7 +60,7 @@
                     </div>
                 </div>
 
-            </div>
+            </div> -->
         </nav>
 
         <!-- Main -->
