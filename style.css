@@ -77,8 +77,8 @@ nav ul{
 
 .nav-icones{
   display: inline-block;
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 1.6rem;
+  height: 1.6rem;
   background-color: var(--text-secondary);
 }
 
@@ -492,8 +492,6 @@ h2{
     margin-left: 0.5rem;
     margin-top: 0.2rem;
 }
-
-
 
 
 

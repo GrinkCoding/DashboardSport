@@ -1,3 +1,6 @@
+
+// Date du jour
+
 const options = {
   weekday: "long",
   year: "numeric",
@@ -8,22 +11,14 @@ const options = {
 document.querySelector(".head-date").textContent = new Date().toLocaleDateString("fr-FR", options);
 
 
-// const items = document.querySelectorAll(".nav-list-item");
+// Liste deroulante année dans sortie
+const selectAnnee = document.getElementById("annee");
+const anneeActuelle = new Date().getFullYear();
+const anneeCreationCompte = 2020;
 
-// items.forEach((item) => {
-//   item.addEventListener("click", () => {
-//     // Retire les classes actives de tous les items et de leurs enfants
-//     items.forEach((el) => {
-//       el.classList.remove("bouton-actif-nav-list-item");
-//       el.querySelector(".nav-liens").classList.remove("bouton-actif-nav-liens");
-//       el.querySelector(".nav-icones").classList.remove(
-//         "bouton-actif-nav-icones",
-//       );
-//     });
-
-//     // Ajoute les classes à l'item cliqué et à ses enfants
-//     item.classList.add("bouton-actif-nav-list-item");
-//     item.querySelector(".nav-liens").classList.add("bouton-actif-nav-liens");
-//     item.querySelector(".nav-icones").classList.add("bouton-actif-nav-icones");
-//   });
-// });
+for (let a = anneeActuelle; a >= anneeCreationCompte ; a--) {
+  const option = document.createElement("option");
+  option.value = a;
+  option.textContent = a;
+  selectAnnee.appendChild(option);
+}
