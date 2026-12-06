@@ -80,10 +80,11 @@ html{
     width:12rem;
     padding:0.6rem;
     margin:2rem 1rem;
-    border-radius:2rem;
-    background-color: var(--color-running);
+    border-radius:var(--radius);
+    /* background-color: var(--color-running); */
+    background-color: var(--bg-main);
     color:var(--text-primary);
-    border:none;
+    border:0.1rem solid var(--border-color);
     outline:none;
     font-size: 1rem;
 }

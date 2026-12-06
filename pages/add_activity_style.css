@@ -240,12 +240,13 @@ width:88%;
 .form-select-sport{
     width:15rem;
     padding:0.8rem;
-    border-radius:2rem;
-    background-color: var(--color-running);
+    border-radius:var(--radius);
+    /* background-color: var(--color-running); */
+    background-color: var(--bg-main);
     color:var(--text-primary);
     margin-top: 1rem;
     margin-left: 2rem;
-    border:none;
+    border:0.1rem solid var(--border-color);
     outline:none;
 }
 
