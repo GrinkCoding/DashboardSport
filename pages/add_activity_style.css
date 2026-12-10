@@ -175,7 +175,7 @@ width:88%;
     margin-top:2rem;
     background:var(--bg-card);
     text-align:center;
-    border-radius:2rem;
+    border-radius:var(--radius);
     border:0.1rem solid var(--border-color);
     cursor:pointer;
     display:flex;
@@ -183,22 +183,6 @@ width:88%;
     align-items:center;
 }
 
-.enregistrer-bouton{
-    width:14rem;
-    padding:0.8rem;
-    margin-top:4rem;
-    margin-left:2rem;
-    background:var(--color-running);
-    color:var(--text-primary);
-    text-align:center;
-    border-radius:2rem;
-    cursor:pointer;
-    display:flex;
-    justify-content: space-evenly;
-    align-items:center;
-    border:none;
-    font-weight:bold;
-}
 
 .footer-icone-retour{
     display: inline-block;
@@ -312,7 +296,7 @@ width:88%;
     background:var(--color-running);
     color:var(--text-primary);
     text-align:center;
-    border-radius:2rem;
+    border-radius:var(--radius);
     cursor:pointer;
     display:flex;
     justify-content: space-evenly;
